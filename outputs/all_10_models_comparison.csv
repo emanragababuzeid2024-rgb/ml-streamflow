@@ -1,0 +1,11 @@
+Model,Category,KGE,r,alpha,beta,Test R²,NSE,RMSE,MAE
+SVR (RBF),Classical ML,0.865,0.925,1.044,1.104,0.83,0.83,824.7,459.8
+ANN (MLP),Deep Learning,0.827,0.927,1.073,1.138,0.816,0.816,857.7,513.2
+KNN (k=7),Classical ML,0.813,0.923,1.097,1.14,0.801,0.801,892.7,469.1
+Gradient Boosting,Classical ML,0.793,0.906,1.115,1.144,0.753,0.753,993.1,547.3
+Random Forest,Classical ML,0.767,0.914,1.134,1.171,0.755,0.755,989.0,545.8
+GNN (3-node GCN),Deep Learning,0.764,0.928,0.891,1.197,0.818,0.818,853.1,632.4
+Ridge Regression,Classical ML,0.74,0.841,1.043,1.201,0.622,0.622,1228.9,957.0
+LSTM,Deep Learning,0.727,0.931,1.186,1.188,0.764,0.764,971.8,574.5
+Transformer,Deep Learning,0.66,0.918,1.229,1.238,0.683,0.683,1125.8,648.8
+Monthly Climatology (Baseline),Baseline,0.65,0.883,1.199,1.263,0.603,0.603,1259.9,722.9
