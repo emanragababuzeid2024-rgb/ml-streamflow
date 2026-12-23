@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local-only restricted GRDC data (do NOT publish)
+data_local_only/
+1662100_Q_Month.txt
+*_grdc*.csv
+*_GRDC*.csv
+
+# Secrets & environment
+.env
+.cdsapirc
+*.key
+
+# Python / Jupyter cache
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
